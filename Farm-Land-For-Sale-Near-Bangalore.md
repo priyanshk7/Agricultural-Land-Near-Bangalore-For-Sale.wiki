@@ -1,4 +1,4 @@
- Hosachiguru heralds the coming-of-age of agricultural land management. While primarily being a Farm asset[management company](https://www.hosachiguru.com/)
+ Hosachiguru heralds the coming-of-age of agricultural land management. While primarily being a Farm asset  [management company](https://www.hosachiguru.com/)
 
  At Hosachiguru, we combine a passion for agriculture with social responsibility and economic returns. As much as we’re focused on soil health, water conservation, and the impact we have on the environment, we don’t shy away from higher yields. This dual approach allows us to take on the traditional without disregarding the modern. Meticulous planning and continual innovation keep us on the path to a sustainable greener future.
 
